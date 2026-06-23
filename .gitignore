@@ -13,6 +13,7 @@ results/*
 videos/*
 tensorboard/*
 runs/*
+release-assets/*
 
 # Keep artifact directories visible in fresh clones.
 !models/.gitkeep
