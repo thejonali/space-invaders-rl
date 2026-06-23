@@ -1,0 +1,14 @@
+{
+  "agent": "dqn_large_buffer_seed_2",
+  "episodes": 50,
+  "model_path": "models/ablations/dqn_large_buffer/seed_2/final.zip",
+  "reward_max": 1475.0,
+  "reward_mean": 957.7,
+  "reward_median": 970.0,
+  "reward_min": 610.0,
+  "reward_std": 303.28239315858747,
+  "steps_max": 1894,
+  "steps_mean": 1495.36,
+  "steps_median": 1739.0,
+  "steps_min": 1050
+}

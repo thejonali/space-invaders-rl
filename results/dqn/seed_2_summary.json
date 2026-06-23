@@ -1,0 +1,14 @@
+{
+  "agent": "dqn_seed_2",
+  "episodes": 50,
+  "model_path": "models/dqn/seed_2/final.zip",
+  "reward_max": 845.0,
+  "reward_mean": 635.0,
+  "reward_median": 600.0,
+  "reward_min": 425.0,
+  "reward_std": 153.3623161014465,
+  "steps_max": 1218,
+  "steps_mean": 1105.14,
+  "steps_median": 1152.5,
+  "steps_min": 959
+}

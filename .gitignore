@@ -1,0 +1,42 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated experiment artifacts
+models/*
+results/*
+videos/*
+tensorboard/*
+runs/*
+
+# Keep artifact directories visible in fresh clones.
+!models/.gitkeep
+!results/.gitkeep
+!videos/.gitkeep
+!tensorboard/.gitkeep
+!runs/.gitkeep
+
+# Commit curated result artifacts used by the README and technical report.
+!results/aggregate_summary.csv
+!results/*.png
+!results/random/
+!results/random/*.csv
+!results/random/*.json
+!results/ppo/
+!results/ppo/*.csv
+!results/ppo/*.json
+!results/dqn/
+!results/dqn/*.csv
+!results/dqn/*.json
+!results/ablations/
+!results/ablations/*/
+!results/ablations/*/*.csv
+!results/ablations/*/*.json
+
+# Commit one compact demo video; publish the full video/model set in GitHub Releases.
+!videos/dqn_large_buffer_seeds_1_to_5_grid.mp4

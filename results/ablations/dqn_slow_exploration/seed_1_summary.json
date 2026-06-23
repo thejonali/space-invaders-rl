@@ -1,0 +1,14 @@
+{
+  "agent": "dqn_slow_exploration_seed_1",
+  "episodes": 50,
+  "model_path": "models/ablations/dqn_slow_exploration/seed_1/final.zip",
+  "reward_max": 1020.0,
+  "reward_mean": 754.2,
+  "reward_median": 647.5,
+  "reward_min": 570.0,
+  "reward_std": 205.24707062464984,
+  "steps_max": 1765,
+  "steps_mean": 1258.12,
+  "steps_median": 1005.0,
+  "steps_min": 943
+}

@@ -1,0 +1,13 @@
+{
+  "agent": "random_seed_3",
+  "episodes": 50,
+  "reward_max": 410.0,
+  "reward_mean": 152.4,
+  "reward_median": 150.0,
+  "reward_min": 15.0,
+  "reward_std": 81.94046619345048,
+  "steps_max": 998,
+  "steps_mean": 523.14,
+  "steps_median": 504.5,
+  "steps_min": 286
+}

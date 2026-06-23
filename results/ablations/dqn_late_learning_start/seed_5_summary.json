@@ -1,0 +1,14 @@
+{
+  "agent": "dqn_late_learning_start_seed_5",
+  "episodes": 50,
+  "model_path": "models/ablations/dqn_late_learning_start/seed_5/final.zip",
+  "reward_max": 970.0,
+  "reward_mean": 687.4,
+  "reward_median": 715.0,
+  "reward_min": 465.0,
+  "reward_std": 192.03968339903082,
+  "steps_max": 1010,
+  "steps_mean": 924.16,
+  "steps_median": 926.0,
+  "steps_min": 788
+}

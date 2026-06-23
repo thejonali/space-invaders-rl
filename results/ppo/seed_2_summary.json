@@ -1,0 +1,14 @@
+{
+  "agent": "ppo_seed_2",
+  "episodes": 50,
+  "model_path": "models/ppo/seed_2/final.zip",
+  "reward_max": 285.0,
+  "reward_mean": 285.0,
+  "reward_median": 285.0,
+  "reward_min": 285.0,
+  "reward_std": 0.0,
+  "steps_max": 724,
+  "steps_mean": 720.42,
+  "steps_median": 721.0,
+  "steps_min": 717
+}

@@ -1,0 +1,8 @@
+run_name: random_baseline
+algorithm: random
+env_id: ALE/SpaceInvaders-v5
+seed: 42
+eval_seed: 100
+episodes: 20
+output_path: results/random_scores.csv
+summary_path: results/random_summary.json
